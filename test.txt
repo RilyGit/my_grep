@@ -1,0 +1,5 @@
+hello world
+rust is awesome
+hello rust 
+Hi my bro 
+log212
